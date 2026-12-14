@@ -1,0 +1,6 @@
+{
+  "name": "IDC · Portal Institucional y Chatbot WhatsApp IA",
+  "description": "Plataforma web del Instituto de Diseño y Comunicación (IDC) con botón flotante de WhatsApp (+51 951 938 932), chatbot híbrido con Machine Learning y Gemini AI, base de datos SQLite y consola de Admisión y Secretaría.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
